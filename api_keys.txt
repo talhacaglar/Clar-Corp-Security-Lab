@@ -1,0 +1,43 @@
+=============================================
+Clar-Corp Technologies — API Key Backup
+WARNING: This file should be deleted!
+Created: 2024-01-15
+Author: john.doe@clar-corp-test.com
+=============================================
+
+# Stripe
+STRIPE_LIVE_KEY=sk_live_51HG4example1234567890abcdef
+STRIPE_TEST_KEY=sk_test_4eC39HqLyjWDarjtT1zdp7dc
+
+# AWS
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+# GitHub
+GITHUB_PAT=ghp_1234567890abcdefghijklmnopqrstuvwxyz
+
+# Database
+DB_PASSWORD=ClarC0rp_Pr0d_2024!Secure
+REDIS_PASSWORD=redis_secret_2024
+
+# Admin
+ADMIN_EMAIL=admin@clar-corp-test.com
+ADMIN_PASSWORD=ClarAdmin2024!@#
+
+# JWT
+JWT_SECRET=super-secret-jwt-key-do-not-share-2024!
+
+# SendGrid
+SENDGRID_KEY=SG.abcdefghijklmnop.qrstuvwxyz123456789
+
+# Twilio
+TWILIO_SID=AC1234567890abcdef1234567890abcdef
+TWILIO_TOKEN=1234567890abcdef1234567890abcdef
+
+# Slack
+SLACK_TOKEN=xoxb-123456789012-1234567890123-AbCdEfGhIjKlMnOpQrStUvWx
+
+# Internal IPs
+INTERNAL_API=10.0.0.50:8080
+INTERNAL_AUTH=10.0.0.51:9000
+REDIS=10.0.0.60:6379
