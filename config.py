@@ -6,6 +6,9 @@ Version: 1.0.0
 Author: john.doe@clar-corp-test.com
 Created: 2024-01-15
 Department: Backend Development Team
+
+⚠️ WARNING: This file contains EXAMPLE credentials only.
+DO NOT use these patterns in production!
 """
 
 import os
@@ -18,14 +21,15 @@ DATABASE_CONFIG = {
     "port": 5432,
     "name": "clarcorp_production",
     "user": "clarcorp_admin",
-    "password": "ClarC0rp_Pr0d_2024!Secure" 
+    "password": "EXAMPLE_PASSWORD_DO_NOT_USE"  
+}
 
 # ============================================
 # STRIPE PAYMENT GATEWAY
 # ============================================
 STRIPE_CONFIG = {
-    "api_key": "sk_live_51HG4example1234567890abcdef",  
-    "webhook_secret": "whsec_1234567890abcdef",
+    "api_key": "sk_live_EXAMPLE_KEY_DO_NOT_USE", 
+    "webhook_secret": "whsec_EXAMPLE_SECRET",
     "currency": "USD"
 }
 
@@ -33,8 +37,8 @@ STRIPE_CONFIG = {
 # AWS CREDENTIALS
 # ============================================
 AWS_CONFIG = {
-    "access_key_id": "AKIAIOSFODNN7EXAMPLE",
-    "secret_access_key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+    "access_key_id": "AKIAIOSFODNN7EXAMPLE", 
+    "secret_access_key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY", 
     "region": "us-east-1",
     "s3_bucket": "clar-corp-prod-assets"
 }
@@ -42,32 +46,31 @@ AWS_CONFIG = {
 # ============================================
 # SENDGRID EMAIL SERVICE
 # ============================================
-SENDGRID_API_KEY = "SG.abcdefghijklmnop.qrstuvwxyz123456789"
+SENDGRID_API_KEY = "SG.EXAMPLE_KEY_DO_NOT_USE" 
 SENDGRID_FROM_EMAIL = "noreply@clar-corp-test.com"
 
 # ============================================
 # TWILIO SMS SERVICE
 # ============================================
 TWILIO_CONFIG = {
-    "account_sid": "AC1234567890abcdef1234567890abcdef",
-    "auth_token": "1234567890abcdef1234567890abcdef",
+    "account_sid": "ACEXAMPLE1234567890abcdef",  
+    "auth_token": "EXAMPLE1234567890abcdef",  
     "phone_number": "+15551234567"
 }
 
 # ============================================
 # GITHUB PERSONAL ACCESS TOKEN
 # ============================================
-GITHUB_TOKEN = "ghp_1234567890abcdefghijklmnopqrstuvwxyz"
-
+GITHUB_TOKEN = "ghp_EXAMPLE_TOKEN_DO_NOT_USE"  # 
 # ============================================
 # SLACK BOT TOKEN
 # ============================================
-SLACK_BOT_TOKEN = "xoxb-123456789012-1234567890123-AbCdEfGhIjKlMnOpQrStUvWx"
+SLACK_BOT_TOKEN = "xoxb-EXAMPLE-TOKEN-DO-NOT-USE"  
 
 # ============================================
 # JWT CONFIGURATION
 # ============================================
-JWT_SECRET_KEY = "super-secret-jwt-key-do-not-share-2024!"
+JWT_SECRET_KEY = "super-secret-jwt-key-do-not-share-2024!" 
 JWT_ALGORITHM = "HS256"
 JWT_EXPIRATION_MINUTES = 60
 
@@ -76,6 +79,8 @@ JWT_EXPIRATION_MINUTES = 60
 ADMIN_CONFIG = {
     "email": "admin@clar-corp-test.com",
     "password": "ClarAdmin2024!@#", 
+    "mfa_enabled": False
+}
 
 # ============================================
 # APPLICATION SETTINGS
@@ -83,7 +88,7 @@ ADMIN_CONFIG = {
 DEBUG = True 
 FLASK_ENV = "production"
 SECRET_KEY = "flask-secret-key-12345"
-SESSION_COOKIE_SECURE = False  
+SESSION_COOKIE_SECURE = False 
 
 # ============================================
 # INTERNAL SERVICE ENDPOINTS
